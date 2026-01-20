@@ -13,10 +13,10 @@ Arrow is installed like any other mod by extracting its main directory into the 
 ## Embedded Arrow
 Alternatively, if you want to embed Arrow within your own mod to reduce the number of installations, you can install it in a `modules` subfolder according to the below tree:
 
-`- Mod Directory`
-  `- Assets`
-  `- Localization`
-  `- Modules`
-    `- **ArrowAPI**`
-  `- main.lua`
-  `- config.lua`
+- Mod Directory
+  - Assets
+  - Localization
+  - Modules
+    - **ArrowAPI**
+  - main.lua
+  - config.lua
