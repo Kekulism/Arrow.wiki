@@ -4,7 +4,7 @@ Stands are a custom [Consumable Type](https://github.com/Steamodded/smods/wiki/S
 - [JoJo's Balatro Adventure](https://github.com/VivianGiacobbi/jojobal)
 - [JoJo's Balatro Fanworks](https://github.com/VivianGiacobbi/fanworks-balatro)
 
-<img width="1551" height="809" alt="{064AB9B0-28D5-4EA1-9880-3099F659AE8A}" src="https://github.com/user-attachments/assets/50f0d589-a7c8-4621-aece-9486c25e5033" />
+<img height="600" alt="{064AB9B0-28D5-4EA1-9880-3099F659AE8A}" src="https://github.com/user-attachments/assets/50f0d589-a7c8-4621-aece-9486c25e5033" />
 
 ## Item Declaration
 Stands are declared using `SMODS.Consumable`
@@ -22,7 +22,7 @@ Place the following parameters in the config table.
 ## Atlas Format
 Stands should be formatted in horizontal atlases with at least two "units" of 71x95. A third unit can also be used if `stand_mask` is set to true.
 
-<img width="1365" height="626" alt="{241CE08A-D291-46B9-9F9B-624369023615}" src="https://github.com/user-attachments/assets/15c5395d-8c73-4b38-bd83-eec3d00e9a3d" />
+<img height="400" alt="{241CE08A-D291-46B9-9F9B-624369023615}" src="https://github.com/user-attachments/assets/15c5395d-8c73-4b38-bd83-eec3d00e9a3d" />
 
 * The RED unit (left) is the base card sprite
 * The GREEN unit (center) is the stand sprite. This references both the base card sprite 1 unit to the left and the mask sprite 1 unit to the right
