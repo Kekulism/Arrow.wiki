@@ -20,3 +20,9 @@ Alternatively, if you want to embed Arrow within your own mod to reduce the numb
     - **ArrowAPI**
   - main.lua
   - config.lua
+
+Afterwards, place this code block at the top of your `main.lua` file (or whatever you choose to name your entry point file)
+`local independent_arrow = ArrowAPI`
+`if not independent_arrow then`
+    `SMODS.load_file("modules/Arrow/main.lua")()`
+`end`
