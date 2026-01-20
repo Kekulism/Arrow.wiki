@@ -8,3 +8,11 @@ New Object Types
 - [VHS Tapes](https://github.com/Kekulism/Arrow/wiki/VHS-Tapes)
 
 ***
+
+UI Systems
+
+- Automated Config Menu
+- Automated Credits Menu
+- Palette Editor
+- Challenges Menu
+- Achievements Menu
