@@ -26,9 +26,11 @@ Alternatively, if you want to embed Arrow within your own mod to reduce the numb
   - config.lua
 
 Afterwards, place this code block at the top of your `main.lua` file (or whatever you choose to name your entry point file)
-```local independent_arrow = ArrowAPI
+```
+local independent_arrow = ArrowAPI
 if not independent_arrow then
     SMODS.load_file("modules/Arrow/main.lua")()
-end```
+end
+```
 
 Arrow will take care of any file dependencies and paths if embedded like this, including with its localization. However, you will need to copy its lovely patches into the root directory. This will be addressed come Lovely 0.9.0.
